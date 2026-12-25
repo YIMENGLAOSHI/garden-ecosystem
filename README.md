@@ -3,8 +3,8 @@
 
 > [!IMPORTANT]
 > **🔒 本仓已归档（只读）** · `Python` · 最后推送 2026-12-02 · 33 次提交 · **工程枢纽与生态**
-> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/yimeng2026/garden-registry)。
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> 内容保留作历史追溯；最新有效版本见 [garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)。
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 独立于 `bloombloomgarden` 的 Python 标准库项目。把公开代码生态中有价值的可靠性、世界状态、科研证据和评测机制做成可验证的小接口，而不是再复制一套大型智能体框架。
 
@@ -140,7 +140,7 @@ assert result["executed"] is False
 | `numerically_reproduced` | 固定版本与输入下数值复现 | 全域普遍成立 |
 | `externally_validated` | 有明确独立实验或评审来源 | 永久不可推翻 |
 
-证据记录格式见 [yimeng2026/evidence-schema](https://github.com/yimeng2026/evidence-schema)。
+证据记录格式见 [yimeng2026/evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema)。
 
 ## 调研、版本与许可证
 
